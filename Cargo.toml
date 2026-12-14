@@ -1,0 +1,11 @@
+[package]
+name = "words"
+version = "1.0.0"
+edition = "2024"
+description = "Text and markdown document statistics"
+license = "MIT OR Apache-2.0"
+authors = ["Maxwell van der Pijl"]
+keywords = ["cli", "text", "stats", "markdown", "wc"]
+categories = ["command-line-utilities"]
+
+[dependencies]
