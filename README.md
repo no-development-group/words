@@ -44,16 +44,19 @@ cargo install --git https://github.com/no-development-group/words
 > [!TIP]
 > Using `cargo-update` is recommended; it is easier and can update more than just `words`.
 
-Alternatively, if you have multiple installs from git repos, you can install `cargo-update`:
+> [!CAUTION]
+> ``cargo update`` currently has an issue ([#350](https://github.com/nabijaczleweli/cargo-update/issues/350)), so seeing something like this should be expected until it is fixed:
+> ```
+> Package  Installed                                 Latest                                                       Needs update
+> words    9fb0863ad78bd94b6cc9e73f9bd4d42c98600370  git error: there is no TLS stream available; class=Ssl (16)  No
+> ```
+
+To update multiple crates from git repos, you can install `cargo-update`:
 ```sh
 cargo install cargo-update
 ```
 
-To update just `words`
-```sh
-cargo install-update words
-```
 To update everything from git repos
 ```sh
-cargo install-update -a
+cargo install-update --all --git
 ```
